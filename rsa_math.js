@@ -1,5 +1,3 @@
-// --- SECTION 1: PRIMITIVES & HELPERS (Replacing imports) ---
-
 // 1. Greatest Common Divisor
 const gcd = (a: bigint, b: bigint): bigint => {
   return b === 0n ? a : gcd(b, a % b);
